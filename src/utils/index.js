@@ -8,3 +8,5 @@ export const timeFormat = (ms) => {
   const s = String(totalSec % 60).padStart(2, "0");
   return `${h}:${m}:${s}`;
 }
+
+export const cleanValue = (str) => typeof(str) === "string" ? str.trim().toLowerCase() : str; 

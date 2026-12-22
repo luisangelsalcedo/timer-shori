@@ -1,23 +1,8 @@
 [
     {
         "product": "Auditoria Interna",
-        "label": "Auditar Motivo del Credit",
-        "tmo": 20.0
-    },
-    {
-        "product": "Auditoria Interna",
-        "label": "Factura con Error",
-        "tmo": 10.0
-    },
-    {
-        "product": "Auditoria Interna",
-        "label": "Factura Correcta",
-        "tmo": 4.0
-    },
-    {
-        "product": "Auditoria Interna",
-        "label": "Inicio",
-        "tmo": 0.5
+        "label": "Registro de Auditoría",
+        "tmo": 21.0
     },
     {
         "product": "Carga y Descarga de Facturas",
@@ -201,8 +186,8 @@
     },
     {
         "product": "Facturación - AXA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
+        "label": "Atender Mail",
+        "tmo": 30.0
     },
     {
         "product": "Facturación - AXA",
@@ -241,13 +226,13 @@
     },
     {
         "product": "Facturación - BBVA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
+        "label": "Generar Evento Consolidado",
         "tmo": 20.0
     },
     {
         "product": "Facturación - BBVA",
-        "label": "Generar Evento Consolidado",
-        "tmo": 20.0
+        "label": "Generar Credit",
+        "tmo": 15.0
     },
     {
         "product": "Facturación - BBVA",
@@ -268,11 +253,6 @@
         "product": "Facturación - BMW",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - BMW",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - BMW",
@@ -313,11 +293,6 @@
         "product": "Facturación - BMW Alemania",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - BMW Alemania",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - BMW Alemania",
@@ -366,11 +341,6 @@
     },
     {
         "product": "Facturación - CAIXABANK",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - CAIXABANK",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -408,11 +378,6 @@
         "product": "Facturación - CAMPOFRIO",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - CAMPOFRIO",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - CAMPOFRIO",
@@ -461,11 +426,6 @@
     },
     {
         "product": "Facturación - DIGITTMII (Benelux)",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 15.0
-    },
-    {
-        "product": "Facturación - DIGITTMII (Benelux)",
         "label": "Enviar Factura a Cliente",
         "tmo": 10.0
     },
@@ -491,11 +451,6 @@
     },
     {
         "product": "Facturación - EU LISA (Benelux)",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - EU LISA (Benelux)",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -503,6 +458,11 @@
         "product": "Facturación - EU LISA (Benelux)",
         "label": "Generar Evento Consolidado",
         "tmo": 20.0
+    },
+    {
+        "product": "Facturación - EU LISA (Benelux)",
+        "label": "Enviar Factura a Cliente",
+        "tmo": 10.0
     },
     {
         "product": "Facturación - EU LISA (Benelux)",
@@ -533,11 +493,6 @@
         "product": "Facturación - IBERCAJA",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - IBERCAJA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - IBERCAJA",
@@ -581,11 +536,6 @@
     },
     {
         "product": "Facturación - IBERDROLA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - IBERDROLA",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -626,11 +576,6 @@
     },
     {
         "product": "Facturación - ILUNION",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - ILUNION",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -661,6 +606,36 @@
     },
     {
         "product": "Facturación - ILUNION",
+        "label": "Validar y Archivar PDF",
+        "tmo": 5.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 15.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Generar Evento & Correo Complejo",
+        "tmo": 40.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Generar Evento & Correo Simple",
+        "tmo": 20.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Inicio",
+        "tmo": 0.5
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Solicitar Funding y Acceso",
+        "tmo": 6.0
+    },
+    {
+        "product": "Facturación - ZURICH",
         "label": "Validar y Archivar PDF",
         "tmo": 5.0
     },
@@ -668,11 +643,6 @@
         "product": "Facturación - IT NOW",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - IT NOW",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - IT NOW",
@@ -716,11 +686,6 @@
     },
     {
         "product": "Facturación - MAHOU",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - MAHOU",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -758,11 +723,6 @@
         "product": "Facturación - MAS MOVIL",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - MAS MOVIL",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - MAS MOVIL",
@@ -806,11 +766,6 @@
     },
     {
         "product": "Facturación - MEDIOLANUM",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - MEDIOLANUM",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -848,11 +803,6 @@
         "product": "Facturación - NATURGY LEAN",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - NATURGY LEAN",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - NATURGY LEAN",
@@ -896,11 +846,6 @@
     },
     {
         "product": "Facturación - ODIGEO",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - ODIGEO",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -938,11 +883,6 @@
         "product": "Facturación - ORANGE",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - ORANGE",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - ORANGE",
@@ -986,11 +926,6 @@
     },
     {
         "product": "Facturación - SABA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - SABA",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -1021,6 +956,46 @@
     },
     {
         "product": "Facturación - SABA",
+        "label": "Validar y Archivar PDF",
+        "tmo": 5.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 15.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Generar Credit",
+        "tmo": 15.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Generar Evento Consolidado",
+        "tmo": 20.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Generar Evento Individual",
+        "tmo": 12.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Inicio",
+        "tmo": 0.5
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Reporte",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Solicitar Funding y Acceso",
+        "tmo": 6.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
         "label": "Validar y Archivar PDF",
         "tmo": 5.0
     },
@@ -1028,11 +1003,6 @@
         "product": "Facturación - SABADELL",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - SABADELL",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - SABADELL",
@@ -1073,11 +1043,6 @@
         "product": "Facturación - SANTA LUCIA",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - SANTA LUCIA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - SANTA LUCIA",
@@ -1118,11 +1083,6 @@
         "product": "Facturación - SERUNION",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - SERUNION",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - SERUNION",
@@ -1163,11 +1123,6 @@
         "product": "Facturación - TELEFONICA",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - TELEFONICA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - TELEFONICA",
@@ -1236,11 +1191,6 @@
     },
     {
         "product": "Facturación - UNICAJA",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - UNICAJA",
         "label": "Generar Credit",
         "tmo": 15.0
     },
@@ -1286,11 +1236,6 @@
     },
     {
         "product": "Facturación - WIPO (Benelux)",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 15.0
-    },
-    {
-        "product": "Facturación - WIPO (Benelux)",
         "label": "Enviar Factura a Cliente",
         "tmo": 10.0
     },
@@ -1313,11 +1258,6 @@
         "product": "Facturación - EPO (Benelux)",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
-    },
-    {
-        "product": "Facturación - EPO (Benelux)",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 20.0
     },
     {
         "product": "Facturación - EPO (Benelux)",
@@ -1353,6 +1293,36 @@
         "product": "Facturación - EPO (Benelux)",
         "label": "Validar y Archivar PDF",
         "tmo": 5.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Actualizar el Billing Number",
+        "tmo": 4.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Enviar Factura a Cliente",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Factura Observada",
+        "tmo": 12.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Generar Factura & Actualizar Staff",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Inicio",
+        "tmo": 0.5
     },
     {
         "product": "FX Trades Reval",
@@ -1440,138 +1410,628 @@
         "tmo": 0.5
     },
     {
-        "product": "Analisis MKT y Expenses",
-        "label": "Generar Informe MKT y Expenses",
-        "tmo": 40.0
-    },
-    {
-        "product": "Analisis MKT y Expenses",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "ARQ Demandas",
-        "label": "Generar Informe ARQ Demandas",
-        "tmo": 40.0
-    },
-    {
-        "product": "ARQ Demandas",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "Billing & Collection",
-        "label": "Extraer REAL vs FCST",
-        "tmo": 20.0
-    },
-    {
-        "product": "Billing & Collection",
-        "label": "Generar Informe Billing & Collection",
-        "tmo": 40.0
-    },
-    {
-        "product": "Billing & Collection",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "Control de Gestión",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 30.0
-    },
-    {
-        "product": "Control de Gestión",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "Control de Gestión",
-        "label": "Reunión de Seguimiento con Oficina",
-        "tmo": 30.0
-    },
-    {
-        "product": "Facturación - ZURICH",
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
         "label": "Actualizar Plan de Facturación",
         "tmo": 15.0
     },
     {
-        "product": "Facturación - ZURICH",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 30.0
-    },
-    {
-        "product": "Facturación - ZURICH",
-        "label": "Generar Evento & Correo Complejo",
-        "tmo": 40.0
-    },
-    {
-        "product": "Facturación - ZURICH",
-        "label": "Generar Evento & Correo Simple",
-        "tmo": 20.0
-    },
-    {
-        "product": "Facturación - ZURICH",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "Facturación - ZURICH",
-        "label": "Validar y Archivar PDF",
-        "tmo": 10.0
-    },
-    {
-        "product": "Pendiente Cobro",
-        "label": "Generar Informe Pending Collection",
-        "tmo": 40.0
-    },
-    {
-        "product": "Pendiente Cobro",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "SOW",
-        "label": "Actualizar SOW",
-        "tmo": 20.0
-    },
-    {
-        "product": "SOW",
-        "label": "Inicio",
-        "tmo": 0.5
-    },
-    {
-        "product": "Facturación - JTI (Benelux)",
-        "label": "Actualizar el Billing Number",
-        "tmo": 4.0
-    },
-    {
-        "product": "Facturación - JTI (Benelux)",
-        "label": "Actualizar Plan de Facturación",
-        "tmo": 10.0
-    },
-    {
-        "product": "Facturación - JTI (Benelux)",
-        "label": "Atender Consulta (Mail-Call-Chat)",
-        "tmo": 15.0
-    },
-    {
-        "product": "Facturación - JTI (Benelux)",
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
         "label": "Enviar Factura a Cliente",
         "tmo": 10.0
     },
     {
-        "product": "Facturación - JTI (Benelux)",
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Generar Credit",
+        "tmo": 15.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Generar Evento Consolidado",
+        "tmo": 20.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Generar Evento Individual",
+        "tmo": 12.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Inicio",
+        "tmo": 0.5
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Reporte",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Solicitar Funding y Acceso",
+        "tmo": 6.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Validar y Archivar PDF",
+        "tmo": 5.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Actualizar el Billing Number",
+        "tmo": 4.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Enviar Factura a Cliente",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
         "label": "Factura Observada",
         "tmo": 12.0
     },
     {
-        "product": "Facturación - JTI (Benelux)",
+        "product": "Facturación - PRIVATE (Benelux)",
         "label": "Generar Factura & Actualizar Staff",
         "tmo": 10.0
     },
     {
-        "product": "Facturación - JTI (Benelux)",
+        "product": "Facturación - PRIVATE (Benelux)",
         "label": "Inicio",
         "tmo": 0.5
+    },
+    {
+        "product": "Facturación - AXA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - AXA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Actualizar el Billing Number",
+        "tmo": 4.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Enviar Factura a Cliente",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Factura Observada",
+        "tmo": 12.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Generar Factura & Actualizar Staff",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Inicio",
+        "tmo": 0.5
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Actualizar el Billing Number",
+        "tmo": 4.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Actualizar Plan de Facturación",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Enviar Factura a Cliente",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Factura Observada",
+        "tmo": 12.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Generar Factura & Actualizar Staff",
+        "tmo": 10.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Inicio",
+        "tmo": 0.5
+    },
+    {
+        "product": "Facturación - BBVA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW Alemania",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAIXABANK",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAMPOFRIO",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - DIGITTMII (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EU LISA (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERCAJA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERDROLA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ILUNION",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IT NOW",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAHOU",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAS MOVIL",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MEDIOLANUM",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - NATURGY LEAN",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ODIGEO",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ORANGE",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SANTA LUCIA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SERUNION",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - TELEFONICA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - UNICAJA",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - WIPO (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EPO (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Atender Chat",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BBVA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW Alemania",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAIXABANK",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAMPOFRIO",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - DIGITTMII (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EU LISA (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERCAJA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERDROLA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ILUNION",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IT NOW",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAHOU",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAS MOVIL",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MEDIOLANUM",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - NATURGY LEAN",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ODIGEO",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ORANGE",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SANTA LUCIA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SERUNION",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - TELEFONICA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - UNICAJA",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - WIPO (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EPO (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Atender Call",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BBVA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - BMW Alemania",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAIXABANK",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - CAMPOFRIO",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - DIGITTMII (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EU LISA (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERCAJA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IBERDROLA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ILUNION",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ZURICH",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - IT NOW",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAHOU",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MAS MOVIL",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - MEDIOLANUM",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - NATURGY LEAN",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ODIGEO",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ORANGE",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL BSOS",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SABADELL",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SANTA LUCIA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - SERUNION",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - TELEFONICA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - UNICAJA",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - WIPO (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EPO (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - JTI (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - ALLIANZ INTERNACIONAL",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - PRIVATE (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - EUROPA II (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
+    },
+    {
+        "product": "Facturación - THEMATIC (Benelux)",
+        "label": "Atender Mail",
+        "tmo": 30.0
     }
 ]
